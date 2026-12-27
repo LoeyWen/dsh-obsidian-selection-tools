@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Obsidian vault",
+    "description": "Reads and writes the Markdown notes of one Obsidian vault from the chat. Search contents, list notes, read and edit notes, pick up the daily note, and open a note in the Obsidian app. Set the vault path in this plugin's settings; the most recently opened vault is used when the path is empty. Notes are plain files, so changes appear in Obsidian immediately, and writing a note changes the file on disk with no undo in the chat."
+  }
+}
