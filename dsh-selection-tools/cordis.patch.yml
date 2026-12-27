@@ -1,0 +1,4 @@
+# The Host half registers the audio route; the Client half adds the right-click menu.
+- insert:
+    - id: selection-tools
+      name: '@local/dsh-selection-tools'
