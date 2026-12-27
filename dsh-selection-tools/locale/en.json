@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Selection tools",
+    "description": "Drag-select conversation text, then right-click it: the menu offers \"Explain selection\" and \"Read aloud (Edge TTS)\". Explain sends the selection to the current session as one prompt; Read aloud synthesizes it and plays it. Synthesis sends the selected text to Microsoft's Edge read-aloud service (speech.platform.bing.com) and needs network access; no audio file is kept locally. Disabling the bundle restores the browser context menu."
+  }
+}
