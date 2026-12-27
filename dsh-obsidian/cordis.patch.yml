@@ -1,0 +1,9 @@
+# dsh bundle patch: inserts the Obsidian vault plugin into a profile's layer stack.
+- insert:
+    - id: obsidian
+      name: 'dsh-obsidian'
+      config:
+        vault: ''
+        dailyFolder: 'Daily'
+        dailyFormat: 'YYYY-MM-DD'
+        dailyTemplate: ''
